@@ -12,6 +12,10 @@ voice — to `entry.txt` in `$MAKEFUN_OUTPUT_DIR` (default `/output`):
 
 > You set me for 7, snoozed me twice, then unplugged me mid-scream — I didn't fail to wake you, I was outvoted three-to-nothing by a man who was asleep.
 
+Before writing, `main.ts` validates the entry (unchanged): it must be a
+single non-empty line of at most 280 characters and keep the alarm clock's
+first-person voice; otherwise it throws instead of writing a bad entry.
+
 Run locally:
 
 ```sh
